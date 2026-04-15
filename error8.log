@@ -1,0 +1,27 @@
+﻿Starting Metro Bundler
+iOS Bundling failed 655ms index.js (1 module)
+node.exe : SyntaxError: index.js: [BABEL] C:\Users\Adii\.gemini\antigravity\scratch\genmentor-pro-mobile\index.js: 
+Cannot find module 'react-native-worklets/plugin'
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (SyntaxError: in...orklets/plugin':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Require stack:
+- C:\Users\Adii\.gemini\antigravity\scratch\genmentor-pro-mobile\node_modules\react-native-reanimated\plugin\index.js
+- C:\Users\Adii\.gemini\antigravity\scratch\genmentor-pro-mobile\node_modules\babel-preset-expo\build\index.js
+- C:\Users\Adii\.gemini\antigravity\scratch\genmentor-pro-mobile\node_modules\expo\internal\babel-preset.js
+- 
+C:\Users\Adii\.gemini\antigravity\scratch\genmentor-pro-mobile\node_modules\@expo\metro-config\build\loadBabelConfig.js
+- C:\Users\Adii\.gemini\antigravity\scratch\genmentor-pro-mobile\node_modules\@expo\metro-config\build\babel-transforme
+r.js
+- C:\Users\Adii\.gemini\antigravity\scratch\genmentor-pro-mobile\node_modules\@expo\metro-config\build\transform-worker
+\metro-transform-worker.js
+- C:\Users\Adii\.gemini\antigravity\scratch\genmentor-pro-mobile\node_modules\@expo\metro-config\build\transform-worker
+\transform-worker.js
+- C:\Users\Adii\.gemini\antigravity\scratch\genmentor-pro-mobile\node_modules\metro\src\DeltaBundler\Worker.flow.js
+- C:\Users\Adii\.gemini\antigravity\scratch\genmentor-pro-mobile\node_modules\metro\src\DeltaBundler\Worker.js
+- 
+C:\Users\Adii\.gemini\antigravity\scratch\genmentor-pro-mobile\node_modules\jest-worker\build\workers\processChild.js 
+(While processing: "base$0")

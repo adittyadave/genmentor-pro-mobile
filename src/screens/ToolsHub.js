@@ -3,7 +3,7 @@ import { View, Text, StyleSheet, TextInput, ScrollView, SafeAreaView, TouchableO
 import { Colors } from '../theme/colors';
 import { Card } from '../components/Card';
 import { PrimaryButton } from '../components/PrimaryButton';
-import { Hash, FileText, Sparkles, Wand2, Copy } from 'lucide-react-native';
+import { Hash, FileText, Sparkles, Wand, Copy } from 'lucide-react-native';
 
 const TOOLS = [
   { 

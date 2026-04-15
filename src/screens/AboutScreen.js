@@ -1,8 +1,8 @@
 import React from 'react';
-import { View, Text, StyleSheet, ScrollView, SafeAreaView, Link, TouchableOpacity, Image } from 'react-native';
+import { View, Text, StyleSheet, ScrollView, SafeAreaView, TouchableOpacity, Image } from 'react-native';
 import { Colors } from '../theme/colors';
 import { Card } from '../components/Card';
-import { Github, Globe, Mail, Youtube, Instagram, MessageSquare } from 'lucide-react-native';
+import { Globe, Mail, Video, Camera, MessageSquare } from 'lucide-react-native';
 
 const AboutScreen = () => {
   return (
@@ -24,8 +24,8 @@ const AboutScreen = () => {
         <Text style={styles.sectionTitle}>Connect with Us</Text>
         <View style={styles.socialGrid}>
           {[
-            { icon: <Youtube color={Colors.durantaYellow} size={22} />, label: 'YouTube' },
-            { icon: <Instagram color={Colors.lightViolet} size={22} />, label: 'Instagram' },
+            { icon: <Video color={Colors.durantaYellow} size={22} />, label: 'YouTube' },
+            { icon: <Camera color={Colors.lightViolet} size={22} />, label: 'Instagram' },
             { icon: <MessageSquare color="#5865F2" size={22} />, label: 'Discord' },
             { icon: <Mail color="#F87171" size={22} />, label: 'Support' }
           ].map((item, index) => (

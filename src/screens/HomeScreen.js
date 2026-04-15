@@ -3,7 +3,7 @@ import { View, Text, StyleSheet, ScrollView, SafeAreaView, StatusBar, Image } fr
 import { Colors } from '../theme/colors';
 import { Card } from '../components/Card';
 import { PrimaryButton } from '../components/PrimaryButton';
-import { LayoutDashboard, TrendingUp, Sparkles, Youtube } from 'lucide-react-native';
+import { LayoutDashboard, TrendingUp, Sparkles, Video } from 'lucide-react-native';
 
 const HomeScreen = () => {
   return (
@@ -42,7 +42,7 @@ const HomeScreen = () => {
         <Text style={styles.sectionTitle}>Channel Performance</Text>
         <View style={styles.statsGrid}>
           <Card style={styles.statCard} padding={16}>
-             <Youtube color={Colors.durantaYellow} size={20} />
+             <Video color={Colors.durantaYellow} size={20} />
              <Text style={styles.statValue}>12.4K</Text>
              <Text style={styles.statLabel}>Subscribers</Text>
           </Card>
