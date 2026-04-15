@@ -29,8 +29,15 @@
     },
     "extra": {
       "eas": {
-        "projectId": ""
+        "projectId": "e316e40b-69e5-4cc4-b18d-140855778c4c"
       }
+    },
+    "owner": "gawd6969",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/e316e40b-69e5-4cc4-b18d-140855778c4c"
     }
   }
 }
