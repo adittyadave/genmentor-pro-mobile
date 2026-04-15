@@ -11,7 +11,7 @@ export const PrimaryButton = ({ title, onPress, loading, disabled, style }) => {
         style
       ]} 
       onPress={onPress}
-      disabled={disabled || loading}
+      disabled={!!disabled || !!loading}
       activeOpacity={0.8}
     >
       {loading ? (

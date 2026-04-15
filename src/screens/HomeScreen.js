@@ -93,7 +93,6 @@ const styles = StyleSheet.create({
     color: Colors.durantaYellow,
     fontSize: 28,
     fontWeight: '800',
-    fontFamily: 'System', // Use Outfit if font is loaded
   },
   avatarPlaceholder: {
     width: 50,
